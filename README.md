@@ -6,6 +6,16 @@
 [![License: Apache 2.0](https://img.shields.io/badge/Code_License-Apache_2.0-blue.svg)](LICENSE)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/Framework_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-DOCS)
 [![Live Web App](https://img.shields.io/badge/Live_App-binovainstitute.com%2Ffinance--calculator-059669.svg)](https://binovainstitute.com/finance-calculator/)
+[![3-in-1 Companion Pack](https://img.shields.io/badge/Download-3--in--1_Companion_Pack_(GDrive)-0f2b46.svg)](https://drive.google.com/drive/folders/14wFQFKnKBg8SzhnsBekR6UiS8m8lUDwT)
+
+## 3-in-1 Companion Pack (PDF, Offline HTML App & Google Sheet)
+
+Unduh atau salin langsung seluruh paket **Binova Finance Calculator v1.1.0 (3-in-1 Pack)** dari folder Google Drive resmi:
+
+- **Folder Lengkap (3-in-1 Pack):** [Binova Finance Calculator v1.1.0 (3-in-1 Pack) di Google Drive](https://drive.google.com/drive/folders/14wFQFKnKBg8SzhnsBekR6UiS8m8lUDwT)
+- **Fillable PDF Workbook (CC BY-SA 4.0):** [Binova_Finance_Calculator_Workbook_v1.1.0.pdf](https://drive.google.com/file/d/1Hx5pjmze3_DYf-R7XNyjFnAbycDiat3d/view?usp=drivesdk) (3 halaman A4: matriks rumus & ambang keputusan, lembar kerja boardroom 35 kolom interaktif AcroForm, dan protokol handoff Binova Cash Parser)
+- **Offline Single-File HTML App (Apache-2.0):** [Binova_Finance_Calculator_App_v1.1.0.html](https://drive.google.com/file/d/1kKtOq2H9GUxJsHyAtIDDjgFZar56u-xs/view?usp=drivesdk) (100% lokal tanpa CDN, paritas 30/30 tes dengan `scripts/finance_calculator.py`, Import JSON Cash Parser, mode privasi Ratio-Only `Mask Rp`, ID/EN, Dark Mode)
+- **Google Sheet 8-Tab (CC BY-SA 4.0):** [Binova Finance Calculator v1.1.0 - 6-Module CFO Workbook](https://docs.google.com/spreadsheets/d/1w2QCE0fZuy0CfzWDSlQGSk-6zjXI6pBH4r9QZktANbI/edit) (100% rumus native tanpa Apps Script, siap *File -> Make a copy*)
 
 ## English Overview
 
@@ -23,6 +33,7 @@
 **Binova Finance Calculator** adalah mesin hitung CFO deterministik tanpa dependensi eksternal beserta Public AI Skill yang mencakup 6 keputusan keuangan harian direksi perusahaan menengah Indonesia, terkalibrasi dengan 5 benchmark industri dan 4 preset perusahaan terbuka BEI (NAYZ, TAYS, ENAK, MTDL).
 
 - Gunakan langsung di browser secara 100% lokal: **[binovainstitute.com/finance-calculator/](https://binovainstitute.com/finance-calculator/)**
+- Unduh paket 3-in-1 (Fillable PDF, Offline HTML App, Google Sheet): **[Folder Google Drive v1.1.0](https://drive.google.com/drive/folders/14wFQFKnKBg8SzhnsBekR6UiS8m8lUDwT)**
 - Sambungkan langsung dari output JSON **[Binova Cash Parser](https://github.com/binovainstitute/binova-cash-parser)** lewat flag `--from-cash-parser`.
 
 ## Quick Start (CLI)
@@ -40,8 +51,8 @@ python3 scripts/finance_calculator.py --preset mtdl --all --mask --pretty
 
 ## Dual License
 
-- **Code (`scripts/`, `tests/`):** Apache License 2.0 ([LICENSE](LICENSE))
-- **Framework, Skill & Documentation (`SKILL.md`, `references/`, `README.md`):** Creative Commons Attribution-ShareAlike 4.0 International ([LICENSE-DOCS](LICENSE-DOCS))
+- **Code (`scripts/`, `tests/`, Offline HTML App):** Apache License 2.0 ([LICENSE](LICENSE))
+- **Framework, Skill, PDF Workbook, Google Sheet & Documentation (`SKILL.md`, `references/`, `README.md`):** Creative Commons Attribution-ShareAlike 4.0 International ([LICENSE-DOCS](LICENSE-DOCS))
 
 ## Binova Open-Source Ecosystem / Ekosistem Open-Source Binova
 
