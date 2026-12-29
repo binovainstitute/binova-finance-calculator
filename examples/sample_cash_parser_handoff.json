@@ -1,0 +1,20 @@
+{
+  "audit": {
+    "bank": "BCA",
+    "isPerfect": true,
+    "closing": 480000000
+  },
+  "analytics": {
+    "financeCalculatorBaseline": {
+      "cashRp": 480000000,
+      "cashMillion": 480.0,
+      "revMonthRp": 540000000,
+      "revMonthMillion": 540.0,
+      "gmPct": 33,
+      "fixedOpexRp": 250000000,
+      "fixedOpexMillion": 250.0,
+      "oldDebtMonthRp": 68000000,
+      "oldDebtMonthMillion": 68.0
+    }
+  }
+}

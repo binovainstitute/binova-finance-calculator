@@ -1,2 +1,54 @@
-# binova-finance-calculator
-Open-source 6-Module CFO Finance Calculator (Pricing &amp; Discount Trap, CCC, LER, DSCR, Expansion Payback, Cash Runway), zero-dependency Python &amp; JS engines (100% parity), 100% offline HTML app, IDX benchmarks, and public AI skill by Binova Institute (Apache-2.0 &amp; CC BY-SA 4.0).
+# Binova Finance Calculator
+
+**Open-Source 6-Module Indonesian CFO Calculator + Public AI Skill**
+*By [Binova Institute](https://binovainstitute.com/) (PT Inovasi Berdampak Besar)*
+
+[![License: Apache 2.0](https://img.shields.io/badge/Code_License-Apache_2.0-blue.svg)](LICENSE)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/Framework_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-DOCS)
+[![Live Web App](https://img.shields.io/badge/Live_App-binovainstitute.com%2Ffinance--calculator-059669.svg)](https://binovainstitute.com/finance-calculator/)
+
+## English Overview
+
+**Binova Finance Calculator** is a zero-dependency deterministic CFO calculation engine and Public AI Skill covering 6 daily boardroom decisions for Indonesian mid-market companies:
+
+1. **Pricing Architect & Discount Trap:** Exact required volume jump to offset discounts, COGS inflation compensation, and Good/Better/Best 3-tier pricing.
+2. **Cash Conversion Cycle (CCC):** DIO, DSO, DPO, cash locked in working capital, and cash freed by shaving days off DSO or DIO/DPO.
+3. **Hiring Audit & Labor Efficiency Ratio (LER):** Indonesian total employer burden (THR, BPJS, overhead 1.25x to 1.35x) and incremental Gross Margin required per hire.
+4. **Debt Capacity & DSCR Stress-Test:** Annuity PMT installment, normal DSCR, -25% EBITDA stress DSCR, and maximum safe loan ceiling.
+5. **Expansion Break-Even & Payback:** Monthly BEP plus Bear (-30%), Base, and Bull (+20%) payback months.
+6. **Cash Runway & Crisis Burn Rate:** Survival runway under 0% to 100% revenue drops plus minimum monthly OpEx cut needed to break even.
+
+## Ringkasan Bahasa Indonesia
+
+**Binova Finance Calculator** adalah mesin hitung CFO deterministik tanpa dependensi eksternal beserta Public AI Skill yang mencakup 6 keputusan keuangan harian direksi perusahaan menengah Indonesia, terkalibrasi dengan 5 benchmark industri dan 4 preset perusahaan terbuka BEI (NAYZ, TAYS, ENAK, MTDL).
+
+- Gunakan langsung di browser secara 100% lokal: **[binovainstitute.com/finance-calculator/](https://binovainstitute.com/finance-calculator/)**
+- Sambungkan langsung dari output JSON **[Binova Cash Parser](https://github.com/binovainstitute/binova-cash-parser)** lewat flag `--from-cash-parser`.
+
+## Quick Start (CLI)
+
+```bash
+# Run all 6 CFO modules on a built-in preset
+python3 scripts/finance_calculator.py --preset nayz --all --pretty
+
+# Pipe directly from Binova Cash Parser JSON output
+python3 scripts/finance_calculator.py --from-cash-parser examples/sample_cash_parser_handoff.json --pretty
+
+# Privacy-masked ratio output (zero Rupiah figures exposed)
+python3 scripts/finance_calculator.py --preset mtdl --all --mask --pretty
+```
+
+## Dual License
+
+- **Code (`scripts/`, `tests/`):** Apache License 2.0 ([LICENSE](LICENSE))
+- **Framework, Skill & Documentation (`SKILL.md`, `references/`, `README.md`):** Creative Commons Attribution-ShareAlike 4.0 International ([LICENSE-DOCS](LICENSE-DOCS))
+
+## Binova Open-Source Ecosystem / Ekosistem Open-Source Binova
+
+- [binova-cash-parser](https://github.com/binovainstitute/binova-cash-parser): Indonesian bank statement CSV/TSV parser & cashflow reconciler ([Web Tool](https://binovainstitute.com/cash-parser/))
+- [binova-finance-calculator](https://github.com/binovainstitute/binova-finance-calculator): 6-module deterministic CFO finance calculator ([Web Tool](https://binovainstitute.com/finance-calculator/))
+- [binova-geo-radar](https://github.com/binovainstitute/binova-geo-radar): 6-factor empirical GEO/AEO & blind AI visibility engine ([Web Tool](https://binovainstitute.com/geo-radar/))
+- [financial-decision-canvas](https://github.com/binovainstitute/financial-decision-canvas): **Financial Decision Canvas** (5 Gates capital & business decision framework)
+- [financial-review-canvas](https://github.com/binovainstitute/financial-review-canvas): **Financial Review Canvas** (trailing financial statement diagnostic)
+- [business-simulator](https://github.com/binovainstitute/business-simulator): Monte Carlo & synthetic customer business simulator
+- [Binova Boardroom Pack](https://binovainstitute.com/boardroom-pack/): Complete executive framework & tool suite
