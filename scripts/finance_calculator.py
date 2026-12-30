@@ -28,12 +28,12 @@ PRESETS: Dict[str, Dict[str, Any]] = {
         "name": "PT Hassana Boga Sejahtera Tbk (NAYZ)",
         "industry": "consumer",
         "data": {
-            "pricing": {"price": 35000, "cogs": 24150, "volume": 83300, "discountPct": 10, "cogsRisePct": 6},
-            "ccc": {"revYear": 35000, "cogsYear": 24160, "inv": 4200, "ar": 1030, "ap": 1900, "cutDays": 12},
-            "ler": {"gmMonth": 903, "payrollNow": 420, "newHires": 3, "baseSalary": 8, "burdenFactor": 1.3},
+            "pricing": {"price": 35000, "cogs": 25200, "volume": 56800, "discountPct": 10, "cogsRisePct": 6},
+            "ccc": {"revYear": 23860, "cogsYear": 17180, "inv": 2960, "ar": 268, "ap": 1360, "cutDays": 12},
+            "ler": {"gmMonth": 557, "payrollNow": 310, "newHires": 3, "baseSalary": 8, "burdenFactor": 1.3},
             "dscr": {"ebitdaMonth": 280, "oldDebtMonth": 95, "newLoan": 1500, "ratePct": 12, "tenorMonths": 36},
-            "payback": {"capex": 850, "addFixedMonth": 45, "cmPct": 31, "baseRevMonth": 260},
-            "runway": {"cash": 2780, "revMonth": 2916, "gmPct": 31, "fixedOpex": 1020, "dropPct": 30},
+            "payback": {"capex": 850, "addFixedMonth": 45, "cmPct": 28, "baseRevMonth": 260},
+            "runway": {"cash": 12200, "revMonth": 1988, "gmPct": 28, "fixedOpex": 910, "dropPct": 30},
         },
     },
     "tays": {
