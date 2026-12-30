@@ -4,7 +4,7 @@
 *By [Binova Institute](https://binovainstitute.com/) (PT Inovasi Berdampak Besar)*
 
 [![License: Apache 2.0](https://img.shields.io/badge/Code_License-Apache_2.0-blue.svg)](LICENSE)
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/Framework_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-DOCS)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/Framework_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-CONTENT)
 [![Live Web App](https://img.shields.io/badge/Live_App-binovainstitute.com%2Ffinance--calculator-059669.svg)](https://binovainstitute.com/finance-calculator/)
 [![3-in-1 Companion Pack](https://img.shields.io/badge/Download-3--in--1_Companion_Pack_(GDrive)-0f2b46.svg)](https://drive.google.com/drive/folders/14wFQFKnKBg8SzhnsBekR6UiS8m8lUDwT)
 
@@ -52,7 +52,7 @@ python3 scripts/finance_calculator.py --preset mtdl --all --mask --pretty
 ## Dual License
 
 - **Code (`scripts/`, `tests/`, Offline HTML App):** Apache License 2.0 ([LICENSE](LICENSE))
-- **Framework, Skill, PDF Workbook, Google Sheet & Documentation (`SKILL.md`, `references/`, `README.md`):** Creative Commons Attribution-ShareAlike 4.0 International ([LICENSE-DOCS](LICENSE-DOCS))
+- **Framework, Skill, PDF Workbook, Google Sheet & Documentation (`SKILL.md`, `references/`, `README.md`):** Creative Commons Attribution-ShareAlike 4.0 International ([LICENSE-CONTENT](LICENSE-CONTENT))
 
 ## Binova Open-Source Ecosystem / Ekosistem Open-Source Binova
 
